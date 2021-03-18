@@ -5,5 +5,5 @@
 ---
 
 Sources of inspiration
-
-[CSS in JS](https://github.com/kottans/framework-2021/wiki/CSS-in-JS)
+- [BYO React](https://github.com/kottans/framework-2021/wiki/BYO:-React)
+- [CSS in JS](https://github.com/kottans/framework-2021/wiki/CSS-in-JS)
